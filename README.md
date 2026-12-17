@@ -58,6 +58,12 @@ python demo.py --scenarios real20 --output outputs/real20
 
 完成后打开 **`outputs/demo/report.html`**，即可查看离线报告。输出还包括逐期记录 `steps.csv`、逐路径结果 `episodes.csv`、汇总 `summary.csv` 和运行参数 `run.json`。`--output` 可以指定其他目录；`--paths 1` 至 `--paths 20` 可以控制路径数。
 
+## 需求样本路径
+
+下图从左至右依次展示平稳泊松需求、含随机波动率和跳跃的需求，以及基于钢铁订单数据的需求。横轴为观测日序号，纵轴为需求量。
+
+[![三类需求的样本路径](docs/figures/demand_paths.png)](docs/figures/demand_paths.png)
+
 ## 对比结果
 
 以下为随仓库提供的完整示例：每个场景 20 条 × 366 期，训练种子 2026，固定模型，GPU 推理。主指标为折扣库存持有与积压成本，折扣因子 0.99；数值越小越好。

@@ -37,6 +37,12 @@ python demo.py --scenarios real20 --output outputs/real20
 
 Open `outputs/demo/report.html` for the offline report. The output directory also contains `steps.csv`, `episodes.csv`, `summary.csv` and `run.json`. Use `--paths` for 1–20 paths, `--methods happo,mappo` for selected methods, or `--output` for another directory.
 
+## Sample demand paths
+
+The panels show (a) stationary Poisson demand, (b) demand with stochastic volatility and jumps, and (c) demand based on steel order data. Each panel plots demand against the day index.
+
+[![Sample paths for the three demand scenarios](docs/figures/demand_paths.png)](docs/figures/demand_paths.png)
+
 ## Included results
 
 The [final example](examples/final) contains the full evaluation of the included models (training seed 2026). Primary discounted holding-plus-backlog costs, averaged across 20 paths:
