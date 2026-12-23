@@ -4,6 +4,8 @@ A runnable three-agent supply-chain demo comparing **final HAPPO, fixed MAPPO an
 
 [中文](README.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Configuration](docs/CONFIGURATION.md)
 
+[Minimum LE share experiments and full data](experiments/share_floor/) include code, 44,400 path results and 80 sets of trajectories. The LT-1 study uses symmetric lead times. Its operating cost includes holding and backlog costs only.
+
 ## Install
 
 Python 3.12 was used for release validation.

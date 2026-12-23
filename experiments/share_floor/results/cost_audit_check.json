@@ -1,0 +1,10 @@
+{
+  "evaluated_periods": 16250400,
+  "per_seed_rows": 2700,
+  "summary_rows": 540,
+  "max_abs_state_cost_error": 0.0023434339673258364,
+  "soft_policy_rows": 1590,
+  "penalty_in_reported_cost": false,
+  "discount": 0.99,
+  "training_cost_scale": 10000
+}

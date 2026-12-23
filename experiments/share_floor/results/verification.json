@@ -1,0 +1,81 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "checks": {
+    "main": {
+      "rows": 288,
+      "checked_seed_rows": 1440,
+      "raw_examined": true,
+      "models": 370,
+      "training_steps": 1495036800,
+      "held_out_steps": 8125200
+    },
+    "warm": {
+      "rows": 108,
+      "checked_seed_rows": 540,
+      "raw_examined": true,
+      "models": 155,
+      "training_steps": 626299200,
+      "held_out_steps": 3403800
+    },
+    "equal": {
+      "rows": 72,
+      "checked_seed_rows": 360,
+      "raw_examined": true,
+      "models": 105,
+      "training_steps": 424267200,
+      "held_out_steps": 2305800
+    },
+    "dense": {
+      "rows": 72,
+      "checked_seed_rows": 360,
+      "raw_examined": true,
+      "models": 110,
+      "training_steps": 444470400,
+      "held_out_steps": 2415600
+    }
+  },
+  "figures": {
+    "jump": {
+      "bars": 7,
+      "point_coordinates": 18,
+      "leader_anchors": 5,
+      "heatmap_cells": 42,
+      "vector_pdf": [
+        "panels_jump",
+        "panel_a_jump",
+        "panel_b_jump",
+        "panel_c_jump"
+      ]
+    },
+    "steel": {
+      "bars": 7,
+      "point_coordinates": 18,
+      "leader_anchors": 5,
+      "heatmap_cells": 42,
+      "vector_pdf": [
+        "panels_steel",
+        "panel_a_steel",
+        "panel_b_steel",
+        "panel_c_steel"
+      ]
+    },
+    "poisson": {
+      "bars": 7,
+      "point_coordinates": 18,
+      "leader_anchors": 5,
+      "heatmap_cells": 42,
+      "vector_pdf": [
+        "panels_poisson",
+        "panel_a_poisson",
+        "panel_b_poisson",
+        "panel_c_poisson"
+      ]
+    }
+  }
+}

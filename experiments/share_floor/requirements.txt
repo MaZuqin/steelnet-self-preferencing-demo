@@ -1,0 +1,9 @@
+# Versions used locally (Python 3.12.7, Windows, GPU).
+# PyTorch in this run was the CUDA 12.8 build, 2.11.0+cu128.
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.18.1
+matplotlib==3.10.8
+torch==2.11.0
+# Optional for check_outputs.py --pdf
+PyMuPDF==1.27.2.2

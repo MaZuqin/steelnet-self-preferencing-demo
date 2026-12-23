@@ -6,6 +6,8 @@
 
 [English](README_en.md) · [数据说明](docs/DATA_CARD.md) · [模型说明](docs/MODEL_CARD.md) · [参数与指标](docs/CONFIGURATION.md)
 
+[LEs 最低订单份额实验与全量数据](experiments/share_floor/)提供复现代码、44,400 条逐路径结果及 80 组逐期轨迹。该组实验使用 LT-1 对称提前期，图中运营成本只含库存持有成本和订单积压成本。
+
 ## 安装
 
 已在 Python 3.12 上测试。在终端中运行：
